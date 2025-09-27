@@ -1,0 +1,32 @@
+.home {
+  padding: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.home__title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.home__spaces {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 24px;
+  justify-items: center;
+}
+
+.home__loading,
+.home__empty {
+  text-align: center;
+  font-size: 18px;
+  color: #666;
+  padding: 48px 0;
+}
+
+.home__loading {
+  color: #007bff;
+}

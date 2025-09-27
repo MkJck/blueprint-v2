@@ -1,0 +1,125 @@
+.task-form {
+  width: 100%;
+}
+
+.task-form__title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #333;
+  margin: 0 0 24px 0;
+  text-align: center;
+}
+
+.task-form__form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.task-form__field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.task-form__label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #495057;
+}
+
+.task-form__input,
+.task-form__textarea,
+.task-form__select {
+  padding: 12px;
+  border: 1px solid #ced4da;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.task-form__input:focus,
+.task-form__textarea:focus,
+.task-form__select:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+.task-form__input--error,
+.task-form__select--error {
+  border-color: #dc3545;
+}
+
+.task-form__input--error:focus,
+.task-form__select--error:focus {
+  border-color: #dc3545;
+  box-shadow: 0 0 0 3px rgba(220, 53, 69, 0.1);
+}
+
+.task-form__textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.task-form__checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  color: #495057;
+}
+
+.task-form__checkbox {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+.task-form__checkbox-text {
+  user-select: none;
+}
+
+.task-form__error {
+  color: #dc3545;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.task-form__actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  margin-top: 24px;
+}
+
+.task-form__button {
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+}
+
+.task-form__button--primary {
+  background: #007bff;
+  color: white;
+}
+
+.task-form__button--primary:hover {
+  background: #0056b3;
+  transform: translateY(-1px);
+}
+
+.task-form__button--secondary {
+  background: #6c757d;
+  color: white;
+}
+
+.task-form__button--secondary:hover {
+  background: #545b62;
+  transform: translateY(-1px);
+}

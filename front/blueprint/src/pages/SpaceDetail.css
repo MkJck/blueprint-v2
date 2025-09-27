@@ -1,0 +1,144 @@
+.space-detail {
+  padding: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.space-detail__header {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+}
+
+.space-detail__back-button {
+  background: #f8f9fa;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #495057;
+  transition: all 0.2s ease;
+}
+
+.space-detail__back-button:hover {
+  background: #e9ecef;
+  border-color: #adb5bd;
+}
+
+.space-detail__title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #333;
+  margin: 0;
+  flex: 1;
+}
+
+.space-detail__progress {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 200px;
+}
+
+.space-detail__progress-bar {
+  flex: 1;
+  height: 8px;
+  background: #e9ecef;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.space-detail__progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #007bff, #0056b3);
+  transition: width 0.3s ease;
+}
+
+.space-detail__progress-text {
+  font-size: 14px;
+  font-weight: 600;
+  color: #495057;
+  min-width: 40px;
+}
+
+.space-detail__create-button {
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 24px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.space-detail__create-button:hover {
+  background: #0056b3;
+  transform: translateY(-1px);
+}
+
+.space-detail__form-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.space-detail__form-container {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  max-width: 500px;
+  width: 90%;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.space-detail__tasks {
+  margin-top: 32px;
+}
+
+.space-detail__tasks-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 16px;
+}
+
+.space-detail__tasks-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.space-detail__empty {
+  text-align: center;
+  color: #666;
+  font-size: 16px;
+  padding: 48px 0;
+}
+
+.space-detail__loading,
+.space-detail__error {
+  text-align: center;
+  font-size: 18px;
+  padding: 48px 0;
+}
+
+.space-detail__loading {
+  color: #007bff;
+}
+
+.space-detail__error {
+  color: #dc3545;
+}
